@@ -1,0 +1,438 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077009828988493824",
+    "conversation_id": "2111777223472766993",
+    "created_at": "2026-10-18T11:11:39.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T12:11:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111777223472766993"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2108187072851046400",
+          "start": 3,
+          "username": "Yuki1161_pain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111777223472766993",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111721577574506984",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Yuki1161_pain: 你好我是岐哥9.0--我想我们曾经见过面的\n寻回前8世老朋友互关中\n转发-评论这条帖子，从我的互关中抽取奖励\n250个fo开奖\n\n一等奖--2名28.8RMB\n\n二等奖--3名18.8RMB\n\n三等奖--4名8.8RMB\n\n打广告：接明日方…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1923,
+        "media_key": "3_2111721496225972224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5Xgy8bAAAhr2X.jpg",
+        "width": 1045
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2111721504887246849",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5XhTNbkAEVahU.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2111721537770516480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5XjNtacAA-jt6.jpg",
+        "width": 2560
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2111721549627822080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5Xj54akAAsPwF.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077009828988493824",
+        "conversation_id": "2111777223472766993",
+        "created_at": "2026-10-18T11:11:39.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:11:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111777223472766993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2108187072851046400",
+              "start": 3,
+              "username": "Yuki1161_pain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111777223472766993",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111721577574506984",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Yuki1161_pain: 你好我是岐哥9.0--我想我们曾经见过面的\n寻回前8世老朋友互关中\n转发-评论这条帖子，从我的互关中抽取奖励\n250个fo开奖\n\n一等奖--2名28.8RMB\n\n二等奖--3名18.8RMB\n\n三等奖--4名8.8RMB\n\n打广告：接明日方…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111721496225972224",
+            "3_2111721504887246849",
+            "3_2111721537770516480",
+            "3_2111721549627822080"
+          ]
+        },
+        "author_id": "2108187072851046400",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2111721577574506984",
+        "created_at": "2026-10-18T07:30:32.000Z",
+        "display_text_range": [
+          0,
+          170
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T08:30:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111721577574506984"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FcvjZtwMhP",
+              "end": 194,
+              "expanded_url": "https://x.com/Yuki1161_pain/status/2111721577574506984/photo/1",
+              "media_key": "3_2111721496225972224",
+              "start": 171,
+              "url": "https://t.co/FcvjZtwMhP"
+            },
+            {
+              "display_url": "pic.x.com/FcvjZtwMhP",
+              "end": 194,
+              "expanded_url": "https://x.com/Yuki1161_pain/status/2111721577574506984/photo/1",
+              "media_key": "3_2111721504887246849",
+              "start": 171,
+              "url": "https://t.co/FcvjZtwMhP"
+            },
+            {
+              "display_url": "pic.x.com/FcvjZtwMhP",
+              "end": 194,
+              "expanded_url": "https://x.com/Yuki1161_pain/status/2111721577574506984/photo/1",
+              "media_key": "3_2111721537770516480",
+              "start": 171,
+              "url": "https://t.co/FcvjZtwMhP"
+            },
+            {
+              "display_url": "pic.x.com/FcvjZtwMhP",
+              "end": 194,
+              "expanded_url": "https://x.com/Yuki1161_pain/status/2111721577574506984/photo/1",
+              "media_key": "3_2111721549627822080",
+              "start": 171,
+              "url": "https://t.co/FcvjZtwMhP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111721577574506984",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111721496225972224"
+          },
+          {
+            "media_key": "3_2111721504887246849"
+          },
+          {
+            "media_key": "3_2111721537770516480"
+          },
+          {
+            "media_key": "3_2111721549627822080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1218,
+          "like_count": 56,
+          "quote_count": 1,
+          "reply_count": 42,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "你好我是岐哥9.0--我想我们曾经见过面的\n寻回前8世老朋友互关中\n转发-评论这条帖子，从我的互关中抽取奖励\n250个fo开奖\n\n一等奖--2名28.8RMB\n\n二等奖--3名18.8RMB\n\n三等奖--4名8.8RMB\n\n打广告：接明日方舟清日常以及关卡代打，费用根据具体看练度和要打的关卡浮动\n清日常：一日2RMB\n打关卡：一关3RMB https://t.co/FcvjZtwMhP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:39:19.000Z",
+        "description": "喵。\n互fo 欢迎没事干找我聊天（我要无聊死了）\n防失联小号@xiecar520 ngl开了，欢迎提问喵\nTelegram:https://t.co/SvlMj1KSFy",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 30,
+                "username": "xiecar520"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiecar",
+                "end": 85,
+                "expanded_url": "http://t.me/xiecar",
+                "start": 62,
+                "url": "https://t.co/SvlMj1KSFy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xiecar.online",
+                "end": 23,
+                "expanded_url": "https://xiecar.online/",
+                "start": 0,
+                "url": "https://t.co/F28513p9sS"
+              }
+            ]
+          }
+        },
+        "id": "2077009828988493824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111777223472766993",
+        "name": "xiecar",
+        "pinned_tweet_id": "2079148785356410932",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077009828988493824/1784039844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077032121173151744/HaMYVaEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 238,
+          "following_count": 481,
+          "like_count": 2566,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 408
+        },
+        "url": "https://t.co/F28513p9sS",
+        "username": "xiecar52",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T13:26:19.000Z",
+        "description": "反人類..../淡推中/LGBTQ+全友好\n岐九目/無🐱📷💊🔪🩸/成分複雜致歉\n和戀人 @cecey33 共號中不定時出沒/⬇️⬇️⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 44,
+                "username": "cecey33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/1A9C6pqRYc"
+              }
+            ]
+          }
+        },
+        "id": "2108187072851046400",
+        "is_identity_verified": false,
+        "location": "シャツノミヤ地区 北校C棟の屋上",
+        "most_recent_tweet_id": "2111772117561999761",
+        "name": "岐哥，梦想哭了⁹#心宿二",
+        "pinned_tweet_id": "2111721577574506984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108187072851046400/1791541912",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108505470931697664/vxGEak0s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 125,
+          "following_count": 97,
+          "like_count": 82,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 92
+        },
+        "url": "https://t.co/1A9C6pqRYc",
+        "username": "Yuki1161_pain",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
