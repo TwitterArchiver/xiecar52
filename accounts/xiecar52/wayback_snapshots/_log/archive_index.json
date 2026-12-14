@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T04:59:46",
+  "last_updated": "2026-12-14T04:59:58",
   "html": {
     "https://web.archive.org/web/20260714172122if_/https://twitter.com/xiecar52/status/2077081029488382395": {
       "status": "done",
@@ -5980,58 +5980,67 @@
       "last_updated": "2026-10-15T07:19:35"
     },
     "https://pbs.twimg.com/profile_images/2105347660807049216/dKxy1NTW_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261017170414_twitter_com_xiecar52_status_2111503567031009703.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:59:58"
     },
     "https://pbs.twimg.com/profile_images/1489537206905872384/Wlz54C4Q_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261018013557_twitter_com_xiecar52_status_2111632344088191065.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:59:58"
     },
     "https://pbs.twimg.com/profile_images/2108505470931697664/vxGEak0s_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261018111139_twitter_com_xiecar52_status_2111777223472766993.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:59:58"
     },
     "https://pbs.twimg.com/profile_images/2109622119076425728/QStEWhRo_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261023151814_twitter_com_xiecar52_status_2113651216421163503.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:59:58"
     },
     "https://pbs.twimg.com/profile_images/2094027980209373184/3NHcsgRL_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261023212408_twitter_com_xiecar52_status_2113743299567874338.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:59:58"
     },
     "https://pbs.twimg.com/profile_images/2105809434614419456/smT_FOWD_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261023232512_twitter_com_xiecar52_status_2113773764110660017.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:59:58"
     },
     "https://pbs.twimg.com/profile_images/2098432678441967616/PdqziP33_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261122003801_twitter_com_xiecar52_status_2124301338591023544.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:59:58"
     },
     "https://pbs.twimg.com/profile_images/2126342562076340224/igQV1nWg_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261128042327_twitter_com_xiecar52_status_2126532396892000625.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:59:58"
     },
     "https://pbs.twimg.com/profile_images/2100861677411647488/qLK34Cve_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261128043317_twitter_com_xiecar52_status_2126534872164679904.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:59:58"
     }
   },
   "media": {
@@ -11457,7 +11466,7 @@
       "last_updated": "2026-12-14T04:57:03"
     },
     "20261017170414_twitter_com_xiecar52_status_2111503567031009703.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -11466,7 +11475,7 @@
           "https://pbs.twimg.com/profile_images/2105347660807049216/dKxy1NTW_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:59:46"
+      "last_updated": "2026-12-14T04:59:58"
     },
     "20261017174621_twitter_com_xiecar52_status_2111514165299093699.json": {
       "status": "done",
@@ -11505,7 +11514,7 @@
       "last_updated": "2026-12-14T04:57:03"
     },
     "20261018013557_twitter_com_xiecar52_status_2111632344088191065.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -11514,7 +11523,7 @@
           "https://pbs.twimg.com/profile_images/1489537206905872384/Wlz54C4Q_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:59:46"
+      "last_updated": "2026-12-14T04:59:58"
     },
     "20261018041438_twitter_com_xiecar52_status_2111672279218450522.json": {
       "status": "done",
@@ -11529,7 +11538,7 @@
       "last_updated": "2026-12-14T04:57:03"
     },
     "20261018111139_twitter_com_xiecar52_status_2111777223472766993.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HU5Xgy8bAAAhr2X.jpg",
@@ -11543,10 +11552,10 @@
           "https://pbs.twimg.com/profile_images/2108505470931697664/vxGEak0s_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:59:46"
+      "last_updated": "2026-12-14T04:59:58"
     },
     "20261023151814_twitter_com_xiecar52_status_2113651216421163503.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HVUtAj2a0AAksiV.jpg"
@@ -11557,7 +11566,7 @@
           "https://pbs.twimg.com/profile_images/2109622119076425728/QStEWhRo_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:59:46"
+      "last_updated": "2026-12-14T04:59:58"
     },
     "20261023172121_twitter_com_xiecar52_status_2113682200277434584.json": {
       "status": "done",
@@ -11585,7 +11594,7 @@
       "last_updated": "2026-12-14T04:57:04"
     },
     "20261023212408_twitter_com_xiecar52_status_2113743299567874338.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -11594,10 +11603,10 @@
           "https://pbs.twimg.com/profile_images/2094027980209373184/3NHcsgRL_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:59:46"
+      "last_updated": "2026-12-14T04:59:58"
     },
     "20261023232512_twitter_com_xiecar52_status_2113773764110660017.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -11606,7 +11615,7 @@
           "https://pbs.twimg.com/profile_images/2105809434614419456/smT_FOWD_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:59:46"
+      "last_updated": "2026-12-14T04:59:58"
     },
     "20261024065225_twitter_com_xiecar52_status_2113886310348042415.json": {
       "status": "done",
@@ -11633,7 +11642,7 @@
       "last_updated": "2026-12-14T04:57:04"
     },
     "20261122003801_twitter_com_xiecar52_status_2124301338591023544.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXr4MX0bQAAbnm0.jpg"
@@ -11644,10 +11653,10 @@
           "https://pbs.twimg.com/profile_images/2098432678441967616/PdqziP33_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:59:46"
+      "last_updated": "2026-12-14T04:59:58"
     },
     "20261128042327_twitter_com_xiecar52_status_2126532396892000625.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -11656,10 +11665,10 @@
           "https://pbs.twimg.com/profile_images/2126342562076340224/igQV1nWg_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:59:46"
+      "last_updated": "2026-12-14T04:59:58"
     },
     "20261128043317_twitter_com_xiecar52_status_2126534872164679904.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYHJiHoaoAAUD5d.jpg",
@@ -11672,7 +11681,7 @@
           "https://pbs.twimg.com/profile_images/2100861677411647488/qLK34Cve_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:59:46"
+      "last_updated": "2026-12-14T04:59:58"
     }
   }
 }
